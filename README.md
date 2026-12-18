@@ -2,36 +2,32 @@
 
 <img src="./assets/profile-header.svg" width="920" height="256" alt="">
 
-Webアプリを作って、ブラウザでどこまでできるかを試しています。通知や予定管理のような身近な用途から、音や物理現象の可視化まで、気になるテーマを手を動かして確かめています。
+I build small web apps to explore what browsers can do. I’m interested in web push notifications, tools for everyday tasks, and ways to make measurements easier to explore and compare.
 
-## 公開プロジェクト
+## Projects
 
-### iOS Webプッシュ通知の実験
+### iOS Web Push Notification Test
 
-GitHub Pages 上のWebアプリで、iOSのWebプッシュ通知を試すための検証用プロジェクトです。Web App Manifest と Service Worker を含みます。
+A GitHub Pages test app for trying web push on iOS, with a Web App Manifest and a service worker.
 
-[iOS Webプッシュ通知の実験を見る](https://github.com/kazu1253/ios-push-notification-test)
+[View the iOS web push experiment](https://github.com/kazu1253/ios-push-notification-test)
 
-### テスト日程管理アプリ
+### Test Schedule Management App
 
-テスト日程を管理するアプリの構想です。公開リポジトリでは、プロジェクトの立ち上げ段階を確認できます。
+An early-stage project for organizing exam dates in one place.
 
-[テスト日程管理アプリのリポジトリを見る](https://github.com/kazu1253/ai-Test-Schedule-Management-App)
+[View the exam scheduling project](https://github.com/kazu1253/ai-Test-Schedule-Management-App)
 
-### 物理シミュレーション
+## What I’m exploring
 
-ブラウザ上で物理現象を扱う [physics-sim](https://github.com/tanq-s-lab/physics-sim) のフォークです。
+<img src="./assets/signal-strip.svg" width="920" height="112" alt="">
 
-[physics-sim のフォークを見る](https://github.com/kazu1253/physics-sim)
+- **Web apps:** experimenting with HTML, CSS, JavaScript, and progressive web app features.
+- **Sound and visualization:** measuring sound and finding clear ways to compare the results.
+- **Everyday tools:** simplifying scheduling and repetitive tasks.
 
-## 関心のあるテーマ
-
-- **Webアプリ** — HTML、CSS、JavaScript。PWAやWeb通知の動作検証。
-- **計測・可視化** — 音の違いを測り、結果を比較できる形にすること。
-- **身近な作業の効率化** — 予定管理や繰り返し作業を、使いやすい仕組みにすること。
-
-[公開リポジトリをすべて見る](https://github.com/kazu1253?tab=repositories)
+[Browse my original public repositories](https://github.com/kazu1253?tab=repositories&q=&type=source)
 
 ---
 
-配色の出典は[デジタル庁デザインシステム](https://design.digital.go.jp/dads/foundations/color/)です。公開[デザイントークン](https://github.com/digital-go-jp/design-tokens)を使い、バナーを作成しました。
+The illustrations use the [Digital Agency Design System color palette](https://design.digital.go.jp/dads/foundations/color/) and its public [design tokens](https://github.com/digital-go-jp/design-tokens).

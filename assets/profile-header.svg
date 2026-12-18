@@ -1,21 +1,42 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 256" width="920" height="256">
   <!-- DADS: Blue 50, 100, 200, 900, 1000; Solid Gray 900; White. -->
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .accent { transform-origin: 42px 44px; animation: extend .65s ease-out both; }
+      .window { animation: arrive .85s .1s ease-out both; }
+      .signal { stroke-dasharray: 360; animation: trace 1.4s .65s ease-out both; }
+      .notification { animation: notify 1.65s 1.75s ease-in-out both; }
+    }
+    @keyframes extend { from { transform: scaleX(.12); } to { transform: scaleX(1); } }
+    @keyframes arrive { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes trace { from { stroke-dashoffset: 360; } to { stroke-dashoffset: 0; } }
+    @keyframes notify {
+      0%, 100% { opacity: 0; transform: translateY(5px); }
+      20%, 78% { opacity: 1; transform: translateY(0); }
+    }
+  </style>
   <rect x="2" y="2" width="916" height="252" rx="20" fill="#e8f1fe" stroke="#0017c1" stroke-width="4"/>
-  <rect x="42" y="42" width="46" height="5" rx="2.5" fill="#0017c1"/>
+  <rect class="accent" x="42" y="42" width="46" height="5" rx="2.5" fill="#0017c1"/>
   <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
     <text x="42" y="78" fill="#00118f" font-size="19" font-weight="700" letter-spacing="3">DEVELOPER PROFILE</text>
     <text x="40" y="157" fill="#1a1a1a" font-size="72" font-weight="750">kazu1253</text>
     <text x="42" y="211" fill="#00118f" font-size="24" font-weight="550">Web apps and experiments</text>
   </g>
   <g transform="translate(650 37)">
-    <rect width="220" height="182" rx="18" fill="#ffffff" stroke="#0017c1" stroke-width="2"/>
-    <path d="M1 45h218" stroke="#0017c1" stroke-width="2"/>
-    <g fill="#0017c1">
-      <circle cx="22" cy="23" r="4"/>
-      <circle cx="38" cy="23" r="4"/>
-      <circle cx="54" cy="23" r="4"/>
+    <g class="window">
+      <rect width="220" height="182" rx="18" fill="#ffffff" stroke="#0017c1" stroke-width="2"/>
+      <path d="M1 45h218" stroke="#0017c1" stroke-width="2"/>
+      <g fill="#0017c1">
+        <circle cx="22" cy="23" r="4"/>
+        <circle cx="38" cy="23" r="4"/>
+        <circle cx="54" cy="23" r="4"/>
+      </g>
+      <path d="M24 112h172M24 85h172M24 139h172" stroke="#c5d7fb" stroke-width="2"/>
+      <path class="signal" d="M25 112h30l12-18 16 43 18-66 17 83 19-58 13 26 10-10h35" pathLength="360" fill="none" stroke="#0017c1" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <g class="notification" opacity="0">
+        <rect x="101" y="9" width="104" height="27" rx="7" fill="#00118f"/>
+        <text x="153" y="27" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="12" font-weight="650">PUSH RECEIVED</text>
+      </g>
     </g>
-    <path d="M24 112h172M24 85h172M24 139h172" stroke="#c5d7fb" stroke-width="2"/>
-    <path d="M25 112h30l12-18 16 43 18-66 17 83 19-58 13 26 10-10h35" fill="none" stroke="#0017c1" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 </svg>

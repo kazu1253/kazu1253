@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 112" width="920" height="112">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .track { stroke-dasharray: 820; animation: draw 1.65s .35s ease-out both; }
+      .dot { animation: appear .5s ease-out both; }
+      .middle { animation-delay: .75s; }
+      .end { animation-delay: 1.2s; }
+    }
+    @keyframes draw { from { stroke-dashoffset: 820; } to { stroke-dashoffset: 0; } }
+    @keyframes appear { from { opacity: 0; } to { opacity: 1; } }
+  </style>
+  <rect x="1" y="1" width="918" height="110" rx="15" fill="#e8f1fe" stroke="#0017c1" stroke-width="2"/>
+  <path d="M34 32h852M34 56h852M34 80h852" stroke="#c5d7fb" stroke-width="2"/>
+  <path class="track" d="M34 56h106l32-18 26 36 33-55 32 37h104l34 16 32-32 28 16h98l34-29 31 57 30-28h232" pathLength="820" fill="none" stroke="#0017c1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#ffffff" stroke="#00118f" stroke-width="3">
+    <circle class="dot" cx="34" cy="56" r="6"/>
+    <circle class="dot middle" cx="461" cy="56" r="6"/>
+    <circle class="dot end" cx="886" cy="56" r="6"/>
+  </g>
+</svg>
