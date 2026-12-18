@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="77" height="36" viewBox="0 0 77 36">
+  <style>
+    .tile { fill: #e8f1fe; stroke: #c5d7fb; }
+    .icon { stroke: #0017c1; }
+    .label { fill: #1a1a1a; }
+    @media (prefers-color-scheme: dark) {
+      .tile { fill: #242424; stroke: #666666; }
+      .icon { stroke: #9db7f9; }
+      .label { fill: #f2f2f2; }
+    }
+  </style>
+  <rect class="tile" x=".5" y=".5" width="76" height="35" rx="7"/>
+  <g class="icon" transform="translate(8 7) scale(.916667)" fill="none" stroke="#0017c1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="12" cy="5" rx="9" ry="3" />
+    <path d="M3 5v14a9 3 0 0 0 18 0V5" />
+    <path d="M3 12a9 3 0 0 0 18 0" />
+  </g>
+  <text class="label" x="38" y="18" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1a1a1a">SQL</text>
+</svg>

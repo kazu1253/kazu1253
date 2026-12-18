@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="103" height="36" viewBox="0 0 103 36">
+  <style>
+    .tile { fill: #e8f1fe; stroke: #c5d7fb; }
+    .icon { stroke: #0017c1; }
+    .label { fill: #1a1a1a; }
+    @media (prefers-color-scheme: dark) {
+      .tile { fill: #242424; stroke: #666666; }
+      .icon { stroke: #9db7f9; }
+      .label { fill: #f2f2f2; }
+    }
+  </style>
+  <rect class="tile" x=".5" y=".5" width="102" height="35" rx="7"/>
+  <g class="icon" transform="translate(8 7) scale(.916667)" fill="none" stroke="#0017c1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect width="20" height="14" x="2" y="3" rx="2" />
+    <line x1="8" x2="16" y1="21" y2="21" />
+    <line x1="12" x2="12" y1="17" y2="21" />
+  </g>
+  <text class="label" x="38" y="18" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1a1a1a">Ubuntu</text>
+</svg>
