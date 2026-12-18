@@ -1,8 +1,37 @@
 # kazu1253
 
-<img src="./assets/profile-header.svg" width="920" height="256" alt="">
+I build web apps and websites. I’m interested in web notifications, scheduling tools, and visualizing sound measurements.
 
-I build small web apps to explore what browsers can do. I’m interested in web push notifications, tools for everyday tasks, and ways to make measurements easier to explore and compare.
+**Status:** No public status set · **Affiliation or role:** Not listed
+
+[Open my developer profile](https://kazu1253.github.io/kazu1253/) · [Browse original public repositories](https://github.com/kazu1253?tab=repositories&amp;type=source)
+
+## Tech stack
+
+### Programming languages
+
+<img src="./docs/icons/terminal.svg" width="22" height="22" alt=""> Python &nbsp;
+<img src="./docs/icons/braces.svg" width="22" height="22" alt=""> JavaScript &nbsp;
+<img src="./docs/icons/file-code.svg" width="22" height="22" alt=""> TypeScript &nbsp;
+<img src="./docs/icons/diamond.svg" width="22" height="22" alt=""> Ruby &nbsp;
+<img src="./docs/icons/coffee.svg" width="22" height="22" alt=""> Java
+
+### Query language
+
+<img src="./docs/icons/database.svg" width="22" height="22" alt=""> SQL
+
+### Markup and styles
+
+<img src="./docs/icons/code-xml.svg" width="22" height="22" alt=""> HTML &nbsp;
+<img src="./docs/icons/palette.svg" width="22" height="22" alt=""> CSS
+
+### Framework
+
+<img src="./docs/icons/layers.svg" width="22" height="22" alt=""> Next.js
+
+### Operating system
+
+<img src="./docs/icons/monitor.svg" width="22" height="22" alt=""> Ubuntu
 
 ## Projects
 
@@ -18,16 +47,6 @@ An early-stage project for organizing exam dates in one place.
 
 [View the exam scheduling project](https://github.com/kazu1253/ai-Test-Schedule-Management-App)
 
-## What I’m exploring
-
-<img src="./assets/signal-strip.svg" width="920" height="112" alt="">
-
-- **Web apps:** experimenting with HTML, CSS, JavaScript, and progressive web app features.
-- **Sound and visualization:** measuring sound and finding clear ways to compare the results.
-- **Everyday tools:** simplifying scheduling and repetitive tasks.
-
-[Browse my original public repositories](https://github.com/kazu1253?tab=repositories&q=&type=source)
-
 ---
 
-The illustrations use the [Digital Agency Design System color palette](https://design.digital.go.jp/dads/foundations/color/) and its public [design tokens](https://github.com/digital-go-jp/design-tokens).
+Icons by [Lucide](https://lucide.dev/icons/) ([license](./docs/icons/LICENSE)). The developer page uses the [Digital Agency Design System color palette](https://design.digital.go.jp/dads/foundations/color/).
